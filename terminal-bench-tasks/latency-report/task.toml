@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = ["/app/report.py"]
+
+[task]
+name = "shobhit/latency-report"
+version = "1.0.0"
+description = "Write a reusable incident report script over rotated, gzipped, mixed-offset gateway logs; graded on hidden log sets."
+authors = [{ name = "Shobhit Agnihotri" }]
+keywords = ["log-analysis", "python", "sre", "data-processing"]
+
+[metadata]
+author_name = "Shobhit Agnihotri"
+author_email = "unknown"
+difficulty = "medium"
+category = "software_engineering"
+tags = ["logs", "percentiles", "timezones", "gzip", "sre"]
+expert_time_estimate_min = 25.0
+junior_time_estimate_min = 90.0
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

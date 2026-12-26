@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = ["/app/migrate.py"]
+
+[task]
+name = "shobhit/sqlite-dedupe-migration"
+version = "1.0.0"
+description = "Write an all-or-nothing, re-runnable SQLite migration that merges duplicate customer accounts and adds a unique email index; graded on hidden databases."
+authors = [{ name = "Shobhit Agnihotri" }]
+keywords = ["sqlite", "migration", "python", "data-cleaning"]
+
+[metadata]
+author_name = "Shobhit Agnihotri"
+author_email = "unknown"
+difficulty = "medium"
+category = "software_engineering"
+tags = ["sql", "transactions", "idempotency", "deduplication"]
+expert_time_estimate_min = 25.0
+junior_time_estimate_min = 90.0
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

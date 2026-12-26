@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = ["/app/meter"]
+
+[task]
+name = "shobhit/billing-dst-fix"
+version = "1.0.0"
+description = "Fix three real invoice bugs in a usage-billing package: daylight saving days, exact cents with half-up rounding, and duplicate webhook events."
+authors = [{ name = "Shobhit Agnihotri" }]
+keywords = ["bugfix", "python", "timezones", "decimal", "billing"]
+
+[metadata]
+author_name = "Shobhit Agnihotri"
+author_email = "unknown"
+difficulty = "medium"
+category = "software_engineering"
+tags = ["dst", "zoneinfo", "decimal", "idempotency", "billing"]
+expert_time_estimate_min = 20.0
+junior_time_estimate_min = 75.0
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]
